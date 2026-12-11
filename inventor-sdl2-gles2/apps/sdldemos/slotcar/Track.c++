@@ -46,6 +46,7 @@
 #define NDEBUG
 #endif
 #include <assert.h>
+#include <stdlib.h>
 
 #define CAR_OFFSET 0.01
 
